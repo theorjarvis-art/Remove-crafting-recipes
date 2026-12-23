@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[3,)"
+license="All Rights Reserved"
+[[mods]]
+modId="remove_crafting_recipes"
+displayName="Remove Crafting Recipes"
+description="Manage server recipes with operator commands."
+version="@version@"
+[[mixins]]
+config="rcr.mixins.json"
+[[dependencies.remove_crafting_recipes]]
+modId="minecraft"
+type="required"
+versionRange="[@mc@]"
+side="BOTH"

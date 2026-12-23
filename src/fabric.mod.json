@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "remove_crafting_recipes",
+  "name": "Remove Crafting Recipes",
+  "version": "@version@",
+  "environment": "*",
+  "mixins": ["rcr.mixins.json"],
+  "depends": {"minecraft": "=@mc@", "fabricloader": ">=0.19.5", "java": ">=25"}
+}
